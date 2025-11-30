@@ -1,0 +1,1 @@
+This is a basic Asteroids game done as a part of Python course provided by boot.dev
